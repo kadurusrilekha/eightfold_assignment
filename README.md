@@ -33,4 +33,3 @@ c:/Users/91628/OneDrive/Desktop/eightfold/.venv/Scripts/python.exe -m pytest -q
 - The implementation handles one structured source (recruiter CSV) and multiple unstructured sources (GitHub API, resume text, LinkedIn profile) in the sample data.
 - The default schema is the canonical record with provenance and confidence.
 - The custom config can rename or remap fields, normalize values, toggle provenance/confidence, and handle missing values.
-- The design document source is in design_one_pager.md; a PDF placeholder is included at design_one_pager.pdf for convenience.
