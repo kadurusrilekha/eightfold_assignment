@@ -1,0 +1,12 @@
+{
+  "full_name": "Alicia Chen",
+  "primary_email": "alicia.chen@example.com",
+  "phone": "+14155550142",
+  "skills": [
+    "Python",
+    "SQL",
+    "Docker",
+    "AWS"
+  ],
+  "_confidence": 0.83
+}

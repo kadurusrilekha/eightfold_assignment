@@ -1,0 +1,153 @@
+{
+  "candidate_id": "cand-001",
+  "full_name": "Alicia Chen",
+  "emails": [
+    "alicia.chen@example.com"
+  ],
+  "phones": [
+    "+14155550142"
+  ],
+  "location": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US"
+  },
+  "links": {
+    "linkedin": "https://linkedin.com/in/alicia",
+    "github": "https://github.com/alicia",
+    "portfolio": null,
+    "other": []
+  },
+  "headline": "Senior Software Engineer",
+  "years_experience": 8,
+  "skills": [
+    {
+      "name": "Python",
+      "confidence": 0.72,
+      "sources": [
+        "github_api"
+      ]
+    },
+    {
+      "name": "SQL",
+      "confidence": 0.72,
+      "sources": [
+        "github_api"
+      ]
+    },
+    {
+      "name": "Docker",
+      "confidence": 0.72,
+      "sources": [
+        "github_api"
+      ]
+    },
+    {
+      "name": "AWS",
+      "confidence": 0.6,
+      "sources": [
+        "resume_text"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "OpenAI",
+      "title": "Principal Engineer",
+      "start": "2020-01",
+      "end": "2024-12",
+      "summary": "Led platform engineering"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "degree": "MS",
+      "field": "Computer Science",
+      "end_year": 2018
+    }
+  ],
+  "provenance": [
+    {
+      "field": "full_name",
+      "source": "recruiter_csv",
+      "method": "value"
+    },
+    {
+      "field": "emails",
+      "source": "recruiter_csv",
+      "method": "value"
+    },
+    {
+      "field": "phones",
+      "source": "recruiter_csv",
+      "method": "value"
+    },
+    {
+      "field": "headline",
+      "source": "recruiter_csv",
+      "method": "value"
+    },
+    {
+      "field": "years_experience",
+      "source": "recruiter_csv",
+      "method": "value"
+    },
+    {
+      "field": "links.github",
+      "source": "github_api",
+      "method": "value"
+    },
+    {
+      "field": "skills",
+      "source": "github_api",
+      "method": "value"
+    },
+    {
+      "field": "skills",
+      "source": "github_api",
+      "method": "value"
+    },
+    {
+      "field": "skills",
+      "source": "github_api",
+      "method": "value"
+    },
+    {
+      "field": "skills",
+      "source": "resume_text",
+      "method": "value"
+    },
+    {
+      "field": "links.linkedin",
+      "source": "linkedin_profile",
+      "method": "value"
+    },
+    {
+      "field": "location.city",
+      "source": "linkedin_profile",
+      "method": "value"
+    },
+    {
+      "field": "location.region",
+      "source": "linkedin_profile",
+      "method": "value"
+    },
+    {
+      "field": "location.country",
+      "source": "linkedin_profile",
+      "method": "value"
+    },
+    {
+      "field": "experience",
+      "source": "linkedin_profile",
+      "method": "value"
+    },
+    {
+      "field": "education",
+      "source": "linkedin_profile",
+      "method": "value"
+    }
+  ],
+  "overall_confidence": 0.83
+}
